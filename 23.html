@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para ti descarada </title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #ffeef2;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .heart-bg {
+            position: absolute;
+            color: rgba(214, 51, 132, 0.2);
+            font-size: 20px;
+            top: -10%;
+            z-index: 0;
+            animation: fall linear infinite;
+        }
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            max-width: 450px;
+            width: 90%;
+            z-index: 10;
+            position: relative;
+        }
+
+        .foto-pareja {
+            width: 100%;
+            max-height: 380px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            border: 5px solid #ff4d6d;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin-top: 20px;
+            min-height: 120px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.2s ease;
+        }
+
+        #yesBtn {
+            background-color: #ff4d6d;
+            color: white;
+            box-shadow: 0 4px 15px rgba(255, 77, 109, 0.4);
+            z-index: 15;
+            position: relative;
+        }
+
+        #noBtn {
+            background-color: #adb5bd;
+            color: white;
+            position: relative;
+            z-index: 12;
+        }
+
+        #playlist-container {
+            margin-top: 20px;
+            display: none;
+            text-align: left;
+            animation: fadeIn 1s ease;
+        }
+
+        .song-item {
+            background: #fff0f3;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-left: 5px solid #ff4d6d;
+        }
+
+        .song-info {
+            font-size: 0.85rem;
+            color: #d63384;
+            font-weight: bold;
+            flex: 1;
+            margin-right: 10px;
+        }
+
+        .play-link {
+            text-decoration: none;
+            background: #ff4d6d;
+            color: white;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            transition: background 0.3s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="https://i.postimg.cc/7Zy2Jc8h/IMG-20250627-WA0007.jpg" id="foto" alt="Nosotros" class="foto-pareja">
+        
+        <h1 id="mainTitle">¿Quieres ser mi San Valentín, descarada?</h1>
+        
+        <div class="buttons" id="btnGroup">
+            <button id="yesBtn">¡SÍ! 🤍</button>
+            <button id="noBtn">No 💔</button>
+        </div>
+
+        <div id="playlist-container">
+            <p style="text-align: center; font-weight: bold; color: #ff4d6d; margin-bottom: 15px;">TE AMO  🤍</p>
+            
+            <div class="song-item">
+                <span class="song-info">1. Enséñame a bailar</span>
+                <a href="https://open.spotify.com/track/2NMjggapJcXXM7WccGEBUO?utm_source=google&utm_medium=gemini" target="_blank" class="play-link">Reproducir</a>
+            </div>
+            
+            <div class="song-item">
+                <span class="song-info">2. Volare - Danny Ocean</span>
+                <a href="https://open.spotify.com/track/2U41UTmwP0Pr8cr6thuyds?utm_source=google&utm_medium=gemini" target="_blank" class="play-link">Reproducir</a>
+            </div>
+            
+            <div class="song-item">
+                <span class="song-info">3. 444 - Yan Block</span>
+                <a href="https://open.spotify.com/track/1o4xkdBe0RjSf2u6VXi4OI?utm_source=google&utm_medium=gemini" target="_blank" class="play-link">Reproducir</a>
+            </div>
+            
+            <div class="song-item">
+                <span class="song-info">4. Aguacero</span>
+                <a href="https://open.spotify.com/track/2uflssWlCaJ6CbTMOsUpNI?utm_source=google&utm_medium=gemini" target="_blank" class="play-link">Reproducir</a>
+            </div>
+            
+            <div class="song-item">
+                <span class="song-info">5. Conmigo sin ti - Matisse</span>
+                <a href="https://open.spotify.com/track/4j6C6tO6Yk3A6pC4w5Ym6J" target="_blank" class="play-link">Reproducir</a>
+            </div>
+
+            <div class="song-item">
+                <span class="song-info">6. Vía Láctea - Zoé</span>
+                <a href="https://open.spotify.com/track/1nquycJ4zLhrT23rwtH5Wj?utm_source=google&utm_medium=gemini" target="_blank" class="play-link">Reproducir</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const yesBtn = document.getElementById('yesBtn');
+        const noBtn = document.getElementById('noBtn');
+        const playlistContainer = document.getElementById('playlist-container');
+        const btnGroup = document.getElementById('btnGroup');
+        const title = document.getElementById('mainTitle');
+
+        let noScale = 1;
+        let yesScale = 1;
+
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart-bg');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 5000);
+        }
+        setInterval(createHeart, 400);
+
+        yesBtn.addEventListener('click', () => {
+            title.innerHTML = "¡Ya sabía que te mueres por mi! 💕";
+            btnGroup.style.display = 'none';
+            playlistContainer.style.display = 'block';
+            document.body.style.backgroundColor = "#ffc2d1";
+            setInterval(createHeart, 100);
+        });
+
+        const trollUser = () => {
+            noScale -= 0.12;
+            if (noScale < 0.35) noScale = 0.35;
+            yesScale += 0.45;
+            if (yesScale > 6) yesScale = 6;
+
+            const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+            
+            noBtn.style.position = 'fixed';
+            noBtn.style.left = `${x}px`;
+            noBtn.style.top = `${y}px`;
+            noBtn.style.transform = `scale(${noScale})`;
+            yesBtn.style.transform = `scale(${yesScale})`;
+        };
+
+        noBtn.addEventListener('mouseover', trollUser);
+        noBtn.addEventListener('touchstart', (e) => {
+            e.preventDefault();
+            trollUser();
+        });
+    </script>
+</body>
+</html>
